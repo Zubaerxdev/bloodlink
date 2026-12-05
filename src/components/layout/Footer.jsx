@@ -35,15 +35,7 @@ export default function Footer() {
               Team TRIAXIS to organize donor discovery, emergency request drafts,
               and transparent request tracking.
             </p>
-            <div className="rounded-md border border-[#E7E2DE] bg-[#FAF8F6] p-3.5 text-xs text-[#52525B] leading-relaxed">
-              <div className="flex items-center gap-1.5 font-semibold text-[#202124] mb-1">
-                <ShieldCheck className="h-4 w-4 text-[#287A52]" aria-hidden="true" />
-                <span>Privacy & Prototype Notice</span>
-              </div>
-              This website is a static frontend prototype. All donors, hospital
-              entries, and tracking timelines are fictional sample records. No real
-              personal data is stored, and no request or alert is transmitted.
-            </div>
+
           </div>
 
           <div className="md:col-span-3">
